@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATOM — магазин современной техники</title>
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="shortcut icon" href="../assets/images/icon/main/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons/bootstrap-icons.css">
+
+
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<section class="main-content pb-5">
+    <div class="container">
+        <div class="breadcrumb-custom">
+            <a href="../index.html">ГЛАВНАЯ</a>
+            <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+            <a href="Catalog.html">КАТАЛОГ</a>
+            <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+            <span class="active" id="breadcrumbProduct">ТОВАР</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="container bg-white p-4 rounded-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="product-image">
+                        <img src="../assets/images/thumb/16.png" class="img-fluid object-fit-cover rounded-5"
+                             style="aspect-ratio: 1/1;" alt="Товар" id="productImage">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="product-card d-flex flex-column p-xxl-5" id="productContainer">
+                        <div class="text-center py-5">Загрузка товара...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-4 rounded-5 mt-4">
+            <div class="row">
+                <div class="accordion" id="accordionPanelsStayOpenExample">
+                    <div class="accordion-item border-0 rounded-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-5 text-black rounded-0 shadow-none bg-transparent fw-bold"
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne"
+                                    aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+                                Детали товара
+                            </button>
+                        </h2>
+                        <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+                            <div class="accordion-body fs-5 text-black" id="productDescription">
+                                Загрузка описания...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="../assets/js/bootstrap.bundle.js"></script>
+<script src="../assets/js/loader.js"></script>
+<script src="../assets/js/utils.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/main-script.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof loadSingleProduct === 'function') {
+            loadSingleProduct();
+        } else {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+
+            if (productId) {
+                fetch(`http://localhost:8000/api/products/${productId}`)
+                    .then(res => res.json())
+                    .then(product => {
+                        if (typeof showProduct === 'function') {
+                            showProduct(product);
+                        }
+                        const breadcrumbSpan = document.getElementById('breadcrumbProduct');
+                        if (breadcrumbSpan && product.name) {
+                            breadcrumbSpan.textContent = product.name;
+                        }
+                    })
+                    .catch(err => console.error('Ошибка загрузки товара:', err));
+            }
+        }
+    });
+</script>
+</body>
+
+</html>

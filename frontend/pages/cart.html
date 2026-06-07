@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | АТОМ</title>
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="shortcut icon" href="../assets/images/icon/main/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons/bootstrap-icons.css">
+
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<section class="main-content pb-5">
+
+    <div class="container ">
+        <div class="breadcrumb-custom">
+            <a href="../index.html">ГЛАВНАЯ</a>
+            <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+            <span class="active">КОРЗИНА</span>
+        </div>
+    </div>
+
+    <div class="container ">
+        <h1 class="fw-bold text-muted text-uppercase fs-1">
+            Корзина
+            <span id="cartCount">(0)</span>
+        </h1>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="cart-items-div">
+                    <div class="text-center py-5">Загрузка корзины...</div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 border-0 rounded-4 mt-4 mt-lg-0">
+                <div class="cart-summary-div card pt-2 px-3 pb-2 pb-lg-4 br-15 border-0">
+                    <h6 class="fw-bold mb-3">Итого по корзине</h6>
+                    <div class="d-flex justify-content-between">
+                        <p class="text-muted fs-7 mb-1">Подытог</p>
+                        <p class="text-muted fs-7 mb-1" id="subtotal">0 ₽</p>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <p class="text-muted fs-7 mb-1">Доставка</p>
+                        <p class="text-muted fs-7 mb-1" id="delivery">500 ₽</p>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">Всего</p>
+                        <p class="mb-1" id="total">0 ₽</p>
+                    </div>
+                    <button class="btn btn-grad w-100 br-15 mt-3" onclick="orderView()">Оформить заказ
+                        <i class="bi bi-arrow-right ms-1 translate-middle-x"></i>
+                    </button>
+                    <button class="btn btn-outline-danger w-100 br-15 mt-2" onclick="clearCart()">
+                        <i class="bi bi-trash3 me-2"></i>Очистить корзину
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="../assets/js/bootstrap.bundle.js"></script>
+<script src="../assets/js/loader.js"></script>
+<script src="../assets/js/utils.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/main-script.js"></script>
+
+<script>
+    function orderView() {
+        window.location.href = 'Order.html?source=cart';
+    }
+</script>
+</body>
+
+</html>

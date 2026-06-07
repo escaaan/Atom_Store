@@ -1,0 +1,78 @@
+
+
+.filters-section .offcanvas-body {
+    max-height: 1000vh;
+    overflow-y: auto;
+}
+
+.accordion {
+    --bs-accordion-color: black;
+    --bs-accordion-bg: white;
+    --bs-accordion-transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, border-radius 0.15s ease;
+    --bs-accordion-border-color: var(--bs-border-color);
+    --bs-accordion-border-width: 0;
+    --bs-accordion-border-radius: 15px;
+    --bs-accordion-inner-border-radius: 15px;
+    --bs-accordion-btn-padding-x: 1.25rem;
+    --bs-accordion-btn-padding-y: 1rem;
+    --bs-accordion-btn-color: black;
+    --bs-accordion-btn-bg: white;
+    --bs-accordion-btn-icon-width: 1.25rem;
+    --bs-accordion-btn-icon-transform: rotate(-180deg);
+    --bs-accordion-btn-icon-transition: transform 0.2s ease-in-out;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.25);
+    --bs-accordion-body-padding-x: 1.25rem;
+    --bs-accordion-body-padding-y: 1rem;
+    --bs-accordion-active-color: black;
+    --bs-accordion-active-bg: white;
+}
+
+.form-check-label {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.sort-by .btn:not(.btn-custom) {
+    margin-left: 0 !important;
+}
+
+
+
+
+.sort-by .btn-dark {
+    --bs-btn-hover-bg: #181818;
+}
+
+
+.new-container .grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 15px;
+    row-gap: 20px;
+}
+
+.new-container .grid-container .grid-item {
+    border-radius: var(--card-border-radius);
+    background-color: #101010;
+    cursor: pointer;
+    transition: border 0.5s;
+}
+
+@media (max-width:1200px) {
+    .new-container .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width:768px) {
+    .new-container .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 25px;
+    }
+}
+@media (max-width:576px) {
+    .new-container .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 10px;
+    }
+}

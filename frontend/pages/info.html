@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация | АТОМ</title>
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="shortcut icon" href="../assets/images/icon/main/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="../assets/css/pagestyle/info.css">
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<main class="main-content">
+    <div class="container">
+        <div class="page-header">
+            <h1>Информация для покупателей</h1>
+            <p class="mt-3 fs-5 text-light">Доставка, оплата, возврат и гарантия</p>
+        </div>
+
+        <div class="content-card">
+            <ul class="nav nav-tabs-custom" id="infoTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="delivery-tab" data-bs-toggle="tab" data-bs-target="#delivery" type="button" role="tab">
+                        <i class="bi bi-truck me-2"></i>Доставка
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="payment-tab" data-bs-toggle="tab" data-bs-target="#payment" type="button" role="tab">
+                        <i class="bi bi-credit-card me-2"></i>Оплата
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="return-tab" data-bs-toggle="tab" data-bs-target="#return" type="button" role="tab">
+                        <i class="bi bi-arrow-return-left me-2"></i>Возврат
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="guarantee-tab" data-bs-toggle="tab" data-bs-target="#guarantee" type="button" role="tab">
+                        <i class="bi bi-shield-check me-2"></i>Гарантия
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="infoTabsContent">
+
+                <!-- Доставка -->
+                <div class="tab-pane fade show active" id="delivery" role="tabpanel">
+                    <h2>Способы доставки</h2>
+
+                    <h3><i class="bi bi-box-seam me-2"></i> Курьерская доставка</h3>
+                    <p>Доставка курьером до двери осуществляется в течение <strong>2-5 рабочих дней</strong> после оформления заказа. Курьер свяжется с вами для согласования времени доставки.</p>
+
+                    <h3><i class="bi bi-shop me-2"></i> Самовывоз из пунктов выдачи</h3>
+                    <p>Вы можете забрать заказ из любого пункта выдачи заказов. Срок доставки до пункта выдачи — <strong>2-4 дня</strong>. После поступления заказа в пункт выдачи, вы получите SMS-уведомление.</p>
+
+                    <h3><i class="bi bi-envelope-paper me-2"></i> Почта России</h3>
+                    <p>Доставка Почтой России осуществляется в течение <strong>5-14 дней</strong>. Отслеживание заказа доступно по трек-номеру.</p>
+
+                    <h2 class="mt-4">Стоимость доставки</h2>
+                    <table class="delivery-table">
+                        <thead>
+                        <tr><th>Способ доставки</th><th>Стоимость</th><th>Сроки</th></tr>
+                        </thead>
+                        <tbody>
+                        <tr><td>Курьерская доставка</td><td>500 ₽</td><td>2-5 дней</td></tr>
+                        <tr><td>Самовывоз</td><td>Бесплатно</td><td>2-4 дня</td></tr>
+                        <tr><td>Почта России</td><td>от 350 ₽</td><td>5-14 дней</td></tr>
+                        </tbody>
+                    </table>
+
+                    <div class="alert alert-success mt-3">
+                        <i class="bi bi-gift"></i> <strong>Бесплатная доставка</strong> — при заказе от <strong>10 000 ₽</strong> доставка курьером бесплатно!
+                    </div>
+                </div>
+
+                <!-- Оплата -->
+                <div class="tab-pane fade" id="payment" role="tabpanel">
+                    <h2>Способы оплаты</h2>
+
+                    <div class="payment-method">
+                        <i class="bi bi-credit-card"></i>
+                        <div><strong>Банковской картой онлайн</strong><br><small class="text-muted">Visa, МИР</small></div>
+                    </div>
+                    <div class="payment-method">
+                        <i class="bi bi-cash-stack"></i>
+                        <div><strong>Наличными при получении</strong><br><small class="text-muted">Оплата курьеру при доставке</small></div>
+                    </div>
+
+                    <h2 class="mt-4">Безопасность платежей</h2>
+                    <p>Все платежи защищены современными методами шифрования. Мы не храним данные ваших карт — они передаются напрямую в платёжный шлюз.</p>
+
+                    <div class="alert alert-info">
+                        <i class="bi bi-headset"></i> По вопросам оплаты звоните: <strong>8 (800) 355-35-35</strong>
+                    </div>
+                </div>
+
+                <!-- Возврат -->
+                <div class="tab-pane fade" id="return" role="tabpanel">
+                    <h2>Условия возврата</h2>
+                    <p>Вы можете вернуть товар надлежащего качества в течение <strong>14 дней</strong> с момента получения. Товар должен быть в исходном состоянии, с сохранением заводской упаковки, ярлыков и чеков.</p>
+
+                    <h3>📋 Порядок возврата</h3>
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <div>Свяжитесь с поддержкой: <strong>8 (800) 355-35-35</strong> или <strong>ATOMhelp@mail.ru</strong></div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <div>Сообщите номер заказа и причину возврата</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <div>Упакуйте товар в заводскую упаковку</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <div>Передайте товар курьеру или отправьте почтой</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">5</div>
+                        <div>После проверки товара мы вернём деньги в течение 5-10 дней</div>
+                    </div>
+
+                    <div class="alert alert-warning mt-3">
+                        <i class="bi bi-exclamation-triangle"></i> <strong>Товары, не подлежащие возврату:</strong> наушники (вкладыши), технически сложные товары с гарантийными сроками.
+                    </div>
+                </div>
+
+                <!-- Гарантия -->
+                <div class="tab-pane fade" id="guarantee" role="tabpanel">
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-4">
+                            <div class="guarantee-card">
+                                <div class="guarantee-icon"><i class="bi bi-shield-check"></i></div>
+                                <h4>12 месяцев</h4>
+                                <p>Официальная гарантия</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="guarantee-card">
+                                <div class="guarantee-icon"><i class="bi bi-tools"></i></div>
+                                <h4>Сервисные центры</h4>
+                                <p>По всей России</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="guarantee-card">
+                                <div class="guarantee-icon"><i class="bi bi-headset"></i></div>
+                                <h4>Техподдержка</h4>
+                                <p>24/7</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2>Условия гарантии</h2>
+                    <p>Гарантийный срок составляет <strong>12 месяцев</strong> с момента покупки. В течение этого времени мы бесплатно устраняем производственные дефекты.</p>
+
+                    <h3> Гарантийное обслуживание включает:</h3>
+                    <ul><li>Ремонт или замену неисправного товара</li><li>Бесплатную диагностику</li><li>Консультацию по эксплуатации</li></ul>
+
+                    <h3> Гарантия не распространяется на:</h3>
+                    <ul><li>Механические повреждения и попадание жидкости</li><li>Самостоятельный ремонт</li><li>Аксессуары (чехлы, защитные стёкла)</li></ul>
+
+                    <div class="alert alert-success mt-3">
+                        <i class="bi bi-star"></i> Расширенная гарантия — при оформлении заказа можно приобрести защиту на 24 или 36 месяцев.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<div id="footer-placeholder"></div>
+
+<script src="../assets/js/bootstrap.bundle.js"></script>
+<script src="../assets/js/loader.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        function switchToTab(tabId) {
+            const tabButton = document.querySelector(`button[data-bs-target="#${tabId}"]`);
+            if (tabButton) {
+                const tab = new bootstrap.Tab(tabButton);
+                tab.show();
+
+                history.pushState(null, null, `#${tabId}`);
+            }
+        }
+
+        const hash = window.location.hash;
+        if (hash) {
+            const tabId = hash.substring(1);
+            switchToTab(tabId);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const tabId = this.getAttribute('href').substring(1);
+                if (tabId) {
+                    switchToTab(tabId);
+                }
+            });
+        });
+
+        window.addEventListener('popstate', function() {
+            const hash = window.location.hash;
+            if (hash) {
+                const tabId = hash.substring(1);
+                switchToTab(tabId);
+            }
+        });
+    });
+</script>
+</body>
+
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АТОМ — современная электроника</title>
+
+    <meta name="description" content="АТОМ — магазин современной электроники. Смартфоны, ноутбуки, наушники, аксессуары. Быстрая доставка по всей России.">
+    <meta name="keywords" content="АТОМ, интернет магазин, электроника, смартфоны, ноутбуки, техника, гаджеты">
+    <meta name="author" content="АТОМ">
+    <meta name="robots" content="index, follow">
+
+    <link rel="shortcut icon" href="assets/images/icon/main/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/main-style.css">
+    <link rel="stylesheet" href="assets/css/shop-style.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/pagestyle/home.css">
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<main class="main-content">
+    <div class="container">
+
+        <div class="hero-section">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="hero-title">AТОМ</h1>
+                    <p class="hero-subtitle">
+                        Магазин современной электроники. Только актуальные модели по лучшим ценам.
+                        Быстрая доставка и гарантия качества.
+                    </p>
+
+                    <div class="hero-search">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Поиск товаров..." id="heroSearchInput">
+                            <button class="btn" type="button" id="heroSearchBtn">
+                                <i class="bi bi-search me-1"></i> Найти
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center d-none d-lg-block">
+                    <i class="bi bi-lightning-charge-fill" style="font-size: 8rem; color: #00fca8; opacity: 0.8;"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- РЕЗУЛЬТАТЫ ПОИСКА -->
+        <div id="searchResultsSection" class="search-results-section" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+                <h2 class="section-title mb-0" id="searchResultsTitle">Результаты поиска</h2>
+                <button class="btn btn-outline-danger btn-sm rounded-pill" id="clearSearchBtn" onclick="clearSearch()">
+                    <i class="bi bi-x-lg me-1"></i> Сбросить поиск
+                </button>
+            </div>
+            <div id="searchProductsGrid"></div>
+        </div>
+
+        <div id="about" class="about-section" style="margin-bottom: 50px;">
+            <h2 class="section-title">О компании</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <p style="font-size: 1.1rem; line-height: 1.6; color: #555;">
+                        АТОМ — это команда энтузиастов, которые любят технологии так же, как и вы.
+                        Наш магазин одним из ритейлеров
+                        современной электроники в России.
+                    </p>
+                    <p style="color: #555;">
+                        Мы предлагаем только проверенные бренды и несём ответственность за каждый
+                        проданный товар. Наша цель — сделать качественную электронику доступной для каждого.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2 class="section-title">Что мы предлагаем</h2>
+            <div class="row g-4 mt-2">
+                <div class="col-md-3 col-sm-6">
+                    <div class="feature-card" onclick="location.href='/pages/Catalog.html?category=Mobile%20Phones'">
+                        <div class="feature-icon"><i class="bi bi-phone"></i></div>
+                        <h3 class="feature-title">Смартфоны</h3>
+                        <p class="text-muted">iPhone, Samsung, Google Pixel и другие флагманы</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="feature-card" onclick="location.href='/pages/Catalog.html?category=Computer%20%26%20Laptops'">
+                        <div class="feature-icon"><i class="bi bi-laptop"></i></div>
+                        <h3 class="feature-title">Ноутбуки</h3>
+                        <p class="text-muted">MacBook, ASUS, Lenovo для работы и игр</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="feature-card" onclick="location.href='/pages/Catalog.html?category=Speakers%20%26%20Headphones'">
+                        <div class="feature-icon"><i class="bi bi-headphones"></i></div>
+                        <h3 class="feature-title">Аудиотехника</h3>
+                        <p class="text-muted">Наушники, колонки от ведущих брендов</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                       <div class="feature-card" onclick="location.href='/pages/Catalog.html?category=Accessories'">
+                           <div class="feature-icon"><i class="bi bi-watch"></i></div>
+                           <h3 class="feature-title">Аксессуары</h3>
+                           <p class="text-muted">Часы, переходники, подставки</p>
+                       </div>
+                   </div>
+            </div>
+        </div>
+
+        <div id="news" class="news-section">
+            <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+                <h2 class="section-title mb-0">Новости и акции</h2>
+                <span class="news-badge"><i class="bi bi-megaphone"></i> Горячие новости</span>
+            </div>
+            <div class="news-list">
+                <div class="news-card">
+                    <div class="news-date">10 Апр 2026</div>
+                    <div>
+                        <div class="news-title">❗❗ Поступление iPhone 16 Pro Max</div>
+                        <div class="news-excerpt">Долгожданная новинка уже в наличии. Забирайте первыми — количество ограничено!</div>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">05 Апр 2026</div>
+                    <div>
+                        <div class="news-title">❗ Беспроводные наушники в подарок</div>
+                        <div class="news-excerpt">При покупке любого смартфона — наушники JBL в подарок. Акция действует до конца месяца.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="brands-section">
+            <h2 class="section-title">Бренды</h2>
+            <div class="row g-2 mt-2">
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=Apple'">Apple</div></div>
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=Samsung'">Samsung</div></div>
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=Google'">Google</div></div>
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=Xiaomi'">Xiaomi</div></div>
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=Sony'">Sony</div></div>
+                <div class="col-md-2 col-3"><div class="brand-item" onclick="location.href='/pages/Catalog.html?brand=JBL'">JBL</div></div>
+            </div>
+        </div>
+
+        <div class="advantages-section">
+            <div class="row text-center">
+                <div class="col-md-3 col-6">
+                    <div class="advantage-item">
+                        <div class="advantage-icon"><i class="bi bi-truck"></i></div>
+                        <h4>Быстрая доставка</h4>
+                        <p class="text-gold">По всей России за 2-5 дней</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="advantage-item">
+                        <div class="advantage-icon"><i class="bi bi-shield-check"></i></div>
+                        <h4>Гарантия качества</h4>
+                        <p class="text-gold">Официальная гарантия 12 месяцев</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="advantage-item">
+                        <div class="advantage-icon"><i class="bi bi-arrow-repeat"></i></div>
+                        <h4>Лёгкий возврат</h4>
+                        <p class="text-gold">Возврат товара в течение 14 дней</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="advantage-item">
+                        <div class="advantage-icon"><i class="bi bi-headset"></i></div>
+                        <h4>Поддержка 24/7</h4>
+                        <p class="text-gold">Всегда готовы помочь</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<div id="footer-placeholder"></div>
+
+<script src="assets/js/bootstrap.bundle.js"></script>
+<script src="assets/js/loader.js"></script>
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/main-script.js"></script>
+<script src="assets/js/home.js"></script>
+
+</body>
+</html>

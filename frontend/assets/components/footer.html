@@ -1,0 +1,79 @@
+<footer class="footer container text-light">
+    <div class="links-div row mb-5 justify-content-center">
+        <div class="col-lg-3 col-md-6 pt-3">
+            <h6 class="text-uppercase fw-bold fs-7">АТОМ</h6>
+            <div class="list-group text-break">
+                <a href="../index.html#news" class="list-group-item list-group-item-action fs-7 fw-light">Новости</a>
+                <a href="../index.html#about" class="list-group-item list-group-item-action fs-7 fw-light">О нас</a>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 pt-3">
+            <h6 class="text-uppercase fw-bold fs-7">ПОКУПАТЕЛЯМ</h6>
+            <div class="list-group text-break">
+                <a href="/pages/info.html#delivery" class="list-group-item list-group-item-action fs-7 fw-light">Доставка</a>
+                <a href="/pages/info.html#payment" class="list-group-item list-group-item-action fs-7 fw-light">Оплата</a>
+                <a href="/pages/info.html#return" class="list-group-item list-group-item-action fs-7 fw-light">Возврат</a>
+                <a href="/pages/info.html#guarantee" class="list-group-item list-group-item-action fs-7 fw-light">Гарантия</a>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 pt-3">
+            <h6 class="text-uppercase fw-bold fs-7">СВЯЗЬ С НАМИ</h6>
+            <div class="list-group text-break">
+                <div class="list-group-item fs-7 fw-light">ATOMhelp@mail.ru</div>
+                <div class="list-group-item fs-7 fw-light">8 (800) 355-35-35</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="socials-div row d-flex justify-content-center">
+        <h6 class="text-uppercase fw-bold fs-7 text-center mt-3">МЫ В СОЦСЕТЯХ</h6>
+        <div class="btn-group col-sm-12 col-md-8 col-lg-5 col-xl-4" role="group">
+            <button type="button" class="btn btn-light btn-sm rounded-pill me-2" onclick="showSocialModal('telegram')">
+                <i class="bi bi-telegram"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-12 col-md-12 col-lg-9 col-xl-8" style="height: 35px;"></div>
+        <div class="payments-div col-sm-12 col-md-12 col-lg-3 col-xl-4 d-flex align-items-center justify-content-center justify-content-lg-end mt-4 mt-lg-0 gap-3 translate-end-y">
+            <img src="#" alt="Visa" style="height: 21px;" id="visaIcon">
+            <img src="#" alt="Mir" style="height: 32px;" id="mirIcon">
+        </div>
+    </div>
+
+    <div class="copyrights-div">
+        <hr>
+        <div class="text-center">
+            <p class="text-center text-light-emphasis fs-7 mb-2">
+                © 2026 АТОМ. Все права защищены.
+                <a href="/pages/admin-panel.html" id="adminFooterLink" style="display: none; color: #00fca8; text-decoration: none;"> | Админ-панель</a>
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="/pages/agreement.html" class="text-decoration-none fs-7" style="color: #aaa;">Пользовательское соглашение</a>
+                <span style="color: #555;">|</span>
+                <a href="/pages/privacy.html" class="text-decoration-none fs-7" style="color: #aaa;">Согласие на обработку персональных данных</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="modal fade" id="socialModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title fw-bold" id="modalTitle">
+                    <i class="bi bi-telegram me-2"></i>Telegram
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                Контент загружается...
+            </div>
+            <div class="modal-footer border-secondary">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                <button type="button" class="btn btn-grad" id="modalActionBtn">Перейти</button>
+            </div>
+        </div>
+    </div>
+</div>

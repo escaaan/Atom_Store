@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATOM — магазин современной техники</title>
+
+    <meta name="description" content="ATOM — магазин современной электроники. Смартфоны, ноутбуки, наушники, аксессуары. Быстрая доставка по всей России.">
+    <meta name="keywords" content="ATOM, интернет магазин, электроника, смартфоны, ноутбуки, техника, гаджеты">
+    <meta name="Esca" content="ATOM">
+    <meta name="robots" content="index, follow">
+
+
+    <link rel="shortcut icon" href="../assets/images/icon/main/logo.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+
+    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="stylesheet" href="../assets/css/shop-style.css">
+
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons/bootstrap-icons.css">
+
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<main class="main-content">
+
+    <div class="container mt-1">
+        <div class="breadcrumb-custom">
+            <a href="../index.html">ГЛАВНАЯ</a>
+            <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+            <span class="active">КАТАЛОГ</span>
+        </div>
+    </div>
+
+    <div class="search-bar container " data-bs-theme="dark">
+        <form class="d-flex position-relative" role="search" id="searchForm">
+            <input class="form-control rounded-pill shadow-none search-bar-adj ps-4 pe-6" type="search"
+                   placeholder="Поиск продукта . . ." aria-label="Search" id="searchInput">
+            <button class="btn h-100 rounded-pill position-absolute start-100 translate-end-x px-3 py-2" type="submit">
+                <img src="../assets/images/icon/main/search.svg" alt="search" height="21" style="filter: invert(1);">
+            </button>
+        </form>
+    </div>
+
+    <!-- Сортировка -->
+    <div class="container mb-2 sticky-sort">
+        <div class="sort-by btn-group" role="group">
+            <button type="button" class="btn btn-custom btn-dark fs-6 py-1 rounded-start-5" disabled>Сортировать по</button>
+            <input type="radio" class="btn-check" name="sortRadio" id="sortLatest" autocomplete="off" checked>
+            <label class="btn bg-custom-1 btn-dark border-0 fs-6 py-1" for="sortLatest">Последним</label>
+            <input type="radio" class="btn-check" name="sortRadio" id="sortPriceAsc" autocomplete="off">
+            <label class="btn bg-custom-1 btn-dark border-0 fs-6 py-1" for="sortPriceAsc">Возрастанию цены ↑</label>
+            <input type="radio" class="btn-check" name="sortRadio" id="sortPriceDesc" autocomplete="off">
+            <label class="btn bg-custom-1 btn-dark border-0 fs-6 py-1 rounded-end-5" for="sortPriceDesc">Убыванию цены ↓</label>
+        </div>
+    </div>
+
+    <div class="container d-flex justify-content-between py-4 py-lg-5">
+
+        <!-- Фильтры -->
+        <div class="filters-section d-lg-block col-lg-3">
+            <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="offcanvasResponsive"
+                 aria-labelledby="offcanvasResponsiveLabel">
+
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasResponsiveLabel">Фильтры</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                            data-bs-target="#offcanvasResponsive" aria-label="Close"></button>
+                </div>
+
+                <div class="filters offcanvas-body">
+                    <div class="accordion w-100" id="accordionPanelsStayOpenExample">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true">
+                                    Акции
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+                                <div class="accordion-body">
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none promo-filter" type="checkbox" value="flash" id="promoFlash">
+                                        <label class="form-check-label" for="promoFlash">Распродажа</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none promo-filter" type="checkbox" value="10" id="promo10">
+                                        <label class="form-check-label" for="promo10">Скидка от 10%</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none promo-filter" type="checkbox" value="20" id="promo20">
+                                        <label class="form-check-label" for="promo20">Скидка от 20%</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false">
+                                    Бренды
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Apple" id="brandApple"><label class="form-check-label" for="brandApple">Apple</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Samsung" id="brandSamsung"><label class="form-check-label" for="brandSamsung">Samsung</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Google" id="brandGoogle"><label class="form-check-label" for="brandGoogle">Google</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Huawei" id="brandHuawei"><label class="form-check-label" for="brandHuawei">Huawei</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="OnePlus" id="brandOneplus"><label class="form-check-label" for="brandOneplus">OnePlus</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Honor" id="brandHonor"><label class="form-check-label" for="brandHonor">Honor</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Xiaomi" id="brandXiaomi"><label class="form-check-label" for="brandXiaomi">Xiaomi</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="Sony" id="brandSony"><label class="form-check-label" for="brandSony">Sony</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none brand-filter" type="checkbox" value="JBL" id="brandJBL"><label class="form-check-label" for="brandJBL">JBL</label></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false">
+                                    Категории
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Mobile Phones" id="catMobile">
+                                        <label class="form-check-label" for="catMobile">Смартфоны</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Computer & Laptops" id="catLaptops">
+                                        <label class="form-check-label" for="catLaptops">Ноутбуки и компьютеры</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Photo & Videography" id="catPhoto">
+                                        <label class="form-check-label" for="catPhoto">Фото и видео</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Accessories" id="catAccessories">
+                                        <label class="form-check-label" for="catAccessories">Аксессуары</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Speakers & Headphones" id="catSpeakers">
+                                        <label class="form-check-label" for="catSpeakers">Колонки и наушники</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Smart Watches" id="catWatches">
+                                        <label class="form-check-label" for="catWatches">Умные часы</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input shadow-none category-filter" type="checkbox" value="Other" id="catOther">
+                                        <label class="form-check-label" for="catOther">Другое</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#panelsStayOpen-collapseFour" aria-expanded="false">
+                                    Цены
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseFour" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    <div class="form-check"><input class="form-check-input shadow-none price-filter" type="checkbox" data-min="0" data-max="50000" id="price1"><label class="form-check-label" for="price1">0 - 50,000 ₽</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none price-filter" type="checkbox" data-min="50000" data-max="100000" id="price2"><label class="form-check-label" for="price2">50 000 - 100 000 ₽</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none price-filter" type="checkbox" data-min="100000" data-max="200000" id="price3"><label class="form-check-label" for="price3">100 000 - 200 000 ₽</label></div>
+                                    <div class="form-check"><input class="form-check-input shadow-none price-filter" type="checkbox" data-min="200000" data-max="9999999" id="price4"><label class="form-check-label" for="price4">200 000 ₽ - Higher</label></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <button class="btn btn-grad w-100 mt-3 rounded-pill" id="applyFiltersBtn">Применить фильтры</button>
+                <button class="btn btn-dark w-100 mt-2 rounded-pill" id="resetFiltersBtn">Сбросить фильтры</button>
+            </div>
+        </div>
+
+        <div class="new-container col-12 col-lg-9 ps-lg-4">
+            <div class="grid-container" id="productsGrid">
+                <div class="col-12 text-center text-muted">Загрузка товаров...</div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<div id="footer-placeholder"></div>
+
+<script src="../assets/js/bootstrap.bundle.js"></script>
+<script src="../assets/js/loader.js"></script>
+<script src="../assets/js/utils.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/main-script.js"></script>
+<script src="../assets/js/catalog.js"></script>
+
+
+</body>
+</html>

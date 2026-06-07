@@ -1,0 +1,45 @@
+<nav class="navbar-custom navbar navbar-expand-lg navbar-dark">
+    <div class="container pt-2 pb-1">
+        <a class="navbar-brand fw-bold" href="#" id="navbarBrandLink">
+            <img src="#" id="navbarLogo" alt="ATOM" height="45" style="display: none;">
+            ATOM
+        </a>
+        <button class="navbar-toggler shadow-none p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar">
+            <span class="btn btn-dark fs-7">МЕНЮ</span>
+        </button>
+        <div class="offcanvas offcanvas-custom offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title text-uppercase fw-bold fs-3">Меню</h5>
+                <button type="button" class="btn-close btn-close-black shadow-none" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body nav-underline">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4 fs-7">
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="#" id="navHome">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="#" id="navCatalog">Каталог</a>
+                    </li>
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link text-uppercase" href="#" id="navProfileMobile">Профиль</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a class="btn border-0 position-relative" href="#" id="navCartDesktop" style="display: none;">
+                        <img src="#" alt="Корзина" height="20" id="cartIcon">
+                        <span class="cart-count position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="display: none;">0</span>
+                    </a>
+                    <a class="btn border-0 position-relative text-white" href="#" id="navProfileDesktop" style="display: none;">
+                        <img src="#" alt="Профиль" height="20" class="me-1" id="profileIcon"> Профиль
+                    </a>
+                    <button class="btn btn-outline-danger btn-sm" onclick="logout()" id="logoutBtn" style="display: none;">
+                        <i class="bi bi-box-arrow-right"></i> Выйти
+                    </button>
+                    <a class="btn btn-success btn-sm" href="#" id="loginBtn">
+                        <i class="bi bi-box-arrow-in-right"></i> Войти
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>

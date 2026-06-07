@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа | АТОМ</title>
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="shortcut icon" href="../assets/images/icon/main/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="../assets/css/pagestyle/order.css">
+</head>
+
+<body>
+<div class="loader-div">
+    <div class="loader"></div>
+</div>
+
+<div id="navbar-placeholder"></div>
+
+<section class="main-content pb-5">
+    <div class="container mt-4">
+        <div class="d-flex justify-content-start mb-4">
+            <div class="breadcrumb-custom">
+                <a href="../index.html">ГЛАВНАЯ</a>
+                <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+                <a href="cart.html">КОРЗИНА</a>
+                <i class="bi bi-chevron-right" style="font-size: 0.7rem; color: #666;"></i>
+                <span class="active">ОФОРМЛЕНИЕ ЗАКАЗА</span>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-7">
+                <div class="checkout-card p-3 p-md-4 mb-4">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="section-title-icon">
+                            <i class="bi bi-bag-check fs-5" style="color: #00fca8;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0" style="color: #fff;">Ваш заказ</h5>
+                        <span class="badge bg-secondary rounded-pill" id="itemCountBadge" style="background: #2a2a2a !important;">0 товаров</span>
+                    </div>
+
+                    <div id="orderItemsContainer">
+                        <div class="text-center py-5 text-muted">Загрузка...</div>
+                    </div>
+
+                    <div class="mt-3 pt-2 border-top border-secondary">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span style="color: #aaa;">Сумма</span>
+                            <span class="fw-semibold" id="subtotalAmount" style="color: #ddd;">0 ₽</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span class="fs-5 fw-bold" style="color: #fff;">Итого к оплате</span>
+                            <span class="total-price" id="totalAmount">0 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-card p-3 p-md-4">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="section-title-icon">
+                            <i class="bi bi-pencil-square fs-5" style="color: #00d5ff;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0" style="color: #fff;">Заполните форму заказа</h5>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label-custom"><i class="bi bi-person me-1"></i> Имя *</label>
+                            <input type="text" class="form-input" id="fullName" placeholder="Иван Иванов">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label-custom"><i class="bi bi-telephone me-1"></i> Телефон *</label>
+                            <input type="tel" class="form-input" id="phone" placeholder="+7 (___) ___-__-__"
+                                   maxlength="18" inputmode="numeric">
+
+                            <small class="text-white" style="font-size: 0.7rem;">Максимальная длина номер 11 чисел и должно начинаться с 7 или 8 (например: 79161234567)</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label-custom"><i class="bi bi-envelope me-1"></i> Email *</label>
+                            <input type="email" class="form-input" id="email" placeholder="ivan@mail.ru">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label-custom"><i class="bi bi-geo-alt me-1"></i> Адрес доставки *</label>
+                            <input type="text" class="form-input" id="address" placeholder="г. Москва, ул. Примерная, д. 1">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label-custom"><i class="bi bi-chat me-1"></i> Комментарий</label>
+                            <textarea class="form-input" id="comment" rows="2" placeholder="Ваши пожелания..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="checkout-card p-3 p-md-4">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="section-title-icon">
+                            <i class="bi bi-credit-card fs-5" style="color: #00fca8;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0" style="color: #fff;">Способ оплаты</h5>
+                    </div>
+
+                    <div id="paymentMethods">
+                        <div class="payment-option active" data-method="online">
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input payment-radio" type="radio" name="paymentMethod" id="payOnline" value="online" checked>
+                                <label class="form-check-label payment-title" style="color: #ffffff;" for="payOnline">Банковской картой онлайн</label>
+                                <i class="bi bi-laptop ms-auto" style="color: #666;"></i>
+                            </div>
+                        </div>
+                        <div class="payment-option" data-method="cod">
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input payment-radio" type="radio" name="paymentMethod" id="payCod" value="cod">
+                                <label class="form-check-label payment-title" style="color: #ffffff;" for="payCod">Наличными при получении</label>
+                                <i class="bi bi-cash-stack ms-auto" style="color: #666;"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sbp-block">
+                        <div class="d-flex gap-2">
+                            <i class="bi bi-bank2 fs-4" style="color: #00d5ff;"></i>
+                            <div>
+                                <strong style="color: #fff;">СБП — удобно и безопасно</strong>
+                                <small class="d-block" style="color: #aaa;">Не нужно вводить номер карты</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" id="confirmOrderBtn" class="btn btn-grad w-100 br-15 mt-2 py-3 fw-bold">
+                        <i class="bi bi-check2-circle me-2"></i>Подтвердить заказ
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                    <div class="mt-3">
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="agreeTerms" style="background-color: #1a1a1a; border-color: #ffffff;">
+                            <label class="form-check-label text-white" style="font-size: 0.85rem;" for="agreeTerms">
+                                Я согласен с <a href="/pages/agreement.html" target="_blank" class="text-decoration-none" style="color: #00fca8;">Пользовательским соглашением</a>
+                                и даю согласие на <a href="/pages/privacy.html" target="_blank" class="text-decoration-none" style="color: #00fca8;">обработку персональных данных</a>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="../assets/js/bootstrap.bundle.js"></script>
+<script src="../assets/js/loader.js"></script>
+<script src="../assets/js/utils.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/order.js"></script>
+
+</body>
+
+</html>

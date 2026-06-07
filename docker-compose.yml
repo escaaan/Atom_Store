@@ -1,0 +1,11 @@
+services:
+  atom-shop:
+    build: .
+    container_name: atom-shop
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/atom_store.db:/app/backend/atom_store.db
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
