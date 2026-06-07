@@ -1,5 +1,3 @@
-// assets/js/order.js
-
 let orderItems = [];
 let source = 'cart';
 
