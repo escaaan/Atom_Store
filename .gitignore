@@ -1,2 +1,3 @@
 # Project exclude paths
-/backend/app/
+#/backend/app/
+.idea
